@@ -41,7 +41,7 @@ Dirección Académica ha solicitado un cambio urgente en la regla de negocio:
 Esta aplicación resuelve la validación y control de requisitos para el proceso de matrícula de la carrera de Desarrollo de Software en el PUCE TEC. Específicamente, evalúa si un estudiante cumple con las condiciones académicas necesarias osea que tiene que haber aprobado "Fundamentos de Programación" con una nota mínima de 7 para poder cursar la materia de segundo nivel "Estructuras de Datos".
 
 ### 2. Flujo de Datos
-1. **Entrada de datos:** El sistema solicita por consola el nombre del estudiante y su condición (Reingreso/Arrastre o Primer Semestre).
+1. **Entrada de datos:** El sistema solicita por consola el nombre del estudiante y su condición si es de reingreso/arraste o primero semestre
 2. **Procesamiento del Historial:**
     - Si es de reingreso, se registra la materia prerrequisito en un arreglo y se solicita la nota final obtenida.
     - Si es estudiante nuevo, se le asigna directamente al primer semestre sin cargar historial de materias.
