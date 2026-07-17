@@ -30,3 +30,20 @@ Dirección Académica ha solicitado un cambio urgente en la regla de negocio:
 ### Entregables Finales
 * **Pull Request:** Suban sus cambios a GitHub y abran un *Pull Request* hacia el repositorio original. Se evaluará el historial de commits para validar el trabajo en equipo.
 * **Video de Defensa Técnica (Máximo 3 minutos):** Incluyan el enlace al video en la descripción de su Pull Request. En la grabación deben demostrar la aplicación funcionando sin errores en la terminal, explicar dónde estaba el error oculto y cómo lo solucionaron, y mostrar el código refactorizado con la nueva funcionalidad implementada.
+
+
+
+---
+##  Taller - Fase 1
+### Grupo: [Joseph Collaguazo, Sebastian]
+
+### 1. Descripción del Problema
+Esta aplicación resuelve la validación y control de requisitos para el proceso de matrícula de la carrera de Desarrollo de Software en el PUCE TEC. Específicamente, evalúa si un estudiante cumple con las condiciones académicas necesarias osea que tiene que haber aprobado "Fundamentos de Programación" con una nota mínima de 7 para poder cursar la materia de segundo nivel "Estructuras de Datos".
+
+### 2. Flujo de Datos
+1. **Entrada de datos:** El sistema solicita por consola el nombre del estudiante y su condición (Reingreso/Arrastre o Primer Semestre).
+2. **Procesamiento del Historial:**
+    - Si es de reingreso, se registra la materia prerrequisito en un arreglo y se solicita la nota final obtenida.
+    - Si es estudiante nuevo, se le asigna directamente al primer semestre sin cargar historial de materias.
+3. **Validación de Requisitos:** Al solicitar la materia destino, el sistema recorre el historial del estudiante para verificar la existencia del prerrequisito y evalúa mediante una estructura condicional si la nota es aprobatoria.
+4. **Salida:** El sistema imprime en pantalla si la matrícula fue APROBADA o RECHAZADA.
